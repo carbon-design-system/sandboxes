@@ -12,7 +12,7 @@
   "dependencies": {
     "@carbon/styles": "^1.x",
     "@carbon/web-components": "^2.x",
-    "sass": "^1.64.1"
+    "sass": "^2.0.0"
   },
   "devDependencies": {
     "vite": "^7.1.2",
